@@ -49,7 +49,7 @@
 
 ### 📢 使用须知
 
-- **更新时间**：北京时间2026年12月9日8点00分更新节点1
+- **更新时间**：北京时间2026年12月9日22点00分更新节点2
 - **节点单用户限速**：1000kb/s
 - **⚠️ 禁止滥用**：禁止使用 BT 下载电影、滥发垃圾邮件、DDOS 攻击！BT 下载电影会导致服务器被投诉版权而被封。
 - **想拥有自己的账号**：可以根据[教程](https://gitlab.com/zhifan999/fq/-/wikis/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)自己搭建节点（共20个节点），或者购买推荐的[付费v2ray账号](https://gitlab.com/zhifan999/fq/-/wikis/%E4%BA%91%E5%B8%86%E6%9C%BA%E5%9C%BA)（最低9.9元/月）。
@@ -99,7 +99,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjIw
 | 节点参数 | 参数值 |
 | --- | --- |
 | Address（地址） | `ip5.934618.xyz` |
-| Port（端口） | `23550` |
+| Port（端口） | `36650` |
 | Password（密码） | `dongtaiwang.com` |
 | TLS（传输层安全） | `tls` |
 | SNI（serverName） | `ip5.934618.xyz` |
@@ -109,7 +109,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjIw
 **节点2（AnyTLS）一键导入链接**
 
 ```text
-anytls://dongtaiwang.com@ip5.934618.xyz:23550?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#github-anytls-1
+anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#alvin9999.com%E8%8A%82%E7%82%B9
 ```
 
 > 想搭建自己的 v2ray 节点，参考[自建v2ray服务器教程](https://gitlab.com/zhifan999/fq/-/wikis/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)（共20个节点）；也可以考虑[付费v2ray账号](https://gitlab.com/zhifan999/fq/-/wikis/%E4%BA%91%E5%B8%86%E6%9C%BA%E5%9C%BA)，最低9.9元/月。

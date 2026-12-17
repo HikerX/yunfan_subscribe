@@ -63,6 +63,7 @@
 | --- | --- |
 | [https://gitlab.com/zhifan999/fq/-/wikis/ss免费账号](https://gitlab.com/zhifan999/fq/-/wikis/ss免费账号) | GitLab 网站，建议保存 |
 | [https://alvin9999.com/ss免费账号](https://alvin9999.com/ss免费账号) | Free Air 官网，独立站点，长久地址，建议保存；如果被墙请翻墙打开 |
+| [https://github.com/Alvin9999-max/fanqiang/wiki/ss免费账号](https://github.com/Alvin9999-max/fanqiang/wiki/ss免费账号) | GitHub 网站，建议保存 |
 
 ***
 

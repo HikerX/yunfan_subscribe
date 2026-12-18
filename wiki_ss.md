@@ -49,7 +49,7 @@
 
 ### 📢 使用须知
 
-- **更新时间**：北京时间2026年11月9日8点00分更新节点2
+- **更新时间**：北京时间2026年12月18日15点00分更新节点1
 - **节点单用户限速**：1000kb/s
 - **⚠️ 安全提示**：SSR 和 SS 是比较老的协议，安全性可能不强，建议改用[免费v2ray账号](https://gitlab.com/zhifan999/fq/-/wikis/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)。
 - **⚠️ 禁止滥用**：禁止使用 BT 下载电影、滥发垃圾邮件、DDOS 攻击！BT 下载电影会导致服务器被投诉版权而被封。
@@ -77,7 +77,7 @@
 | --- | --- |
 | 节点 | IPv4 节点 |
 | 地址 | `ssr2.762988.xyz` |
-| 端口 | `33336` |
+| 端口 | `55008` |
 | 密码 | `dongtaiwang.com` |
 | 加密方式 | `chacha20-ietf` |
 | 协议 | `auth_chain_a` |
@@ -86,7 +86,7 @@
 **SSR 节点链接**
 
 ```text
-ssr://c3NyMi43NjI5ODgueHl6OjMzMzM2OmF1dGhfY2hhaW5fYTpjaGFjaGEyMC1pZXRmOnRsczEuMl90aWNrZXRfYXV0aDpaRzl1WjNSaGFYZGhibWN1WTI5dC8_b2Jmc3BhcmFtPSZyZW1hcmtzPVUxTlM2SXFDNTRLNQ
+ssr://c3NyMi43NjI5ODgueHl6OjU1MDA4OmF1dGhfY2hhaW5fYTpjaGFjaGEyMC1pZXRmOnRsczEuMl90aWNrZXRfYXV0aDpaRzl1WjNSaGFYZGhibWN1WTI5dC8_b2Jmc3BhcmFtPSZncm91cD1ZV3gyYVc0NU9UazVMbU52YmVpS2d1ZUN1UQ
 ```
 
 #### 节点2（SS）
